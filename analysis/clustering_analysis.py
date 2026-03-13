@@ -75,7 +75,7 @@ def main():
         print(f"    In 6+ clusters:  {count_many} docs ({count_many/len(documents):.1%})")
 
     print("\n" + "─" * 70)
-    print("4. BOUNDARY DOCUMENTS (highest entropy — genuinely uncertain cluster membership)")
+    print("4. BOUNDARY DOCUMENTS (highest entropy — uncertain cluster membership)")
     print("─" * 70)
 
     probs_clipped = np.clip(probs, 1e-10, 1.0)
@@ -94,7 +94,7 @@ def main():
         print(f"       Text: {doc.text[:150]}…")
 
     print("\n" + "─" * 70)
-    print("5. CLUSTER OVERLAP MATRIX (avg shared membership probability between cluster pairs)")
+    print("5. CLUSTER OVERLAP MATRIX (avg shared membership probability b/w cluster pairs)")
     print("─" * 70)
     print("  (showing pairs where avg shared prob > 0.05)\n")
 
